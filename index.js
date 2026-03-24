@@ -28,7 +28,7 @@ app.put('/user/:id', (request, response) => {
     const id = request.params.id;
     const user = users.find(user => user.id === id);
     const newpassword = request.body.password;
-    user.password = newpassword;
+    user.pwd = newpassword;
     response.send('Contraseña actualizada exitosamente');
 });
 
